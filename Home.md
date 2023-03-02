@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [04] - Projet [Electricien]
 
 ## Membres du groupe
 
@@ -12,7 +12,7 @@ Bryan Devos | Bry-DevOS | [Lien US] | [Lien US]
 
 ## Description du projet
 
-Application permettant a un électricien de gérer sa liste de client ainsi que sa liste de facture
+Application permettant a un électricien de gérer sa liste de client ainsi que sa liste de facture.
 
 ## Technologies choisies
 
