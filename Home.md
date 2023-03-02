@@ -16,9 +16,9 @@ Application permettant a un électricien de gérer sa liste de client ainsi que 
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Node js 
+* Frontend : React nativ
+* Db : A priori mysql
 
 ## Site du projet
 
@@ -28,7 +28,7 @@ Application permettant a un électricien de gérer sa liste de client ainsi que 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/invite/b/cC5PDhZi/ATTI906e54ae3121c4735d1e27d1cebd2858C6A06516/tableau-de-bord-dequipe)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
