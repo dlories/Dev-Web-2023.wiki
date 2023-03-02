@@ -12,7 +12,7 @@ Gonzalez Shayann | Shayann37 | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Application permettant a un électricien de gérer sa liste de client ainsi que sa liste de facture
 
 ## Technologies choisies
 
