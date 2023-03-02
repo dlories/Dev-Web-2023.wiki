@@ -6,7 +6,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Tom Heyerick | Tomich0012 | [Lien US] | [Lien US] 
 Lories Denis | dlories | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
+Gonzalez Shayann | Shayann37 | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
 
 
